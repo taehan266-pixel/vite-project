@@ -1,0 +1,37 @@
+header{
+    justify-content: space-between;
+    position: fixed;
+    top:0;
+    left:0;
+    right:0;
+    a{
+        text-decoration: none;
+        color:white;
+        font-size: 22px;
+    }
+}
+.content{
+    height: 300vh;
+}
+#quick{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background-color: red;
+    color: white;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    svg{
+        width:35px;
+        height:35px;
+    }
+}
+footer{
+    padding: 30px;
+    background-color: yellow;
+    text-align: center;
+}
